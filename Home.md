@@ -19,34 +19,34 @@ TODO(@alex-ac): Написать скрипт для генерации тест
 Ввод:
 
     {
-      "Cams": [
+      "cams": [
         {
-          "Coords": [-0.04, 0.0, 0.0],
-          "Quaternion": [0.0, 0.0, 0.0, 0.0],
-          "Fov": 120.0,
+          "coords": [-0.04, 0.0, 0.0],
+          "rotation": [0.0, 0.0, 0.0, 0.0],
+          "fov": 120.0,
         },
         {
            "Coords": [0.04, 0.0, 0.0]
         }
       ],
-      "Calibration": [
+      "calibration": [
          {
-           "$": "Sphere",
-           "Coords": [0.0, 0.0, -2.0],
-           "R": 1.0
+           "$": "sphere",
+           "coords": [0.0, 0.0, -2.0],
+           "radius": 1.0
          }
       ],
-      "Scene": [
+      "scene": [
          {
-           "$": "Cube",
-           "Coords": [-1.0, 0.0, 5.0],
-           "Edge": 1.0
+           "$": "cube",
+           "coords": [-1.0, 0.0, 5.0],
+           "edge": 1.0
          },
          {
-           "$": "Plane",
-           "Coords": [0.0, -1.0, 3.0],
-           "Width": 10.0,
-           "Length": 10.0
+           "$": "plane",
+           "coords": [0.0, -1.0, 3.0],
+           "width": 10.0,
+           "length": 10.0
          }
       ]
     }
