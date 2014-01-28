@@ -1,8 +1,8 @@
 ## Содержимое вики
 
- * (CodeConventions) &mdash; описание стиля кодирования;
- * (Workflow) &mdash; описание схемы работы с трекером и репозиторием;
- * (Sources) &mdash; описание содержимого репозитория.
+ * [Code Conventions](https://github.com/it-workshop/caroline/wiki/CodeConventions) &mdash; описание стиля кодирования;
+ * [Workflow](https://github.com/it-workshop/caroline/wiki/Workflow) &mdash; описание схемы работы с трекером и репозиторием;
+ * [Sources](https://github.com/it-workshop/caroline/wiki/Sources) &mdash; описание содержимого репозитория.
 
 # Текущее состояние дел
 
