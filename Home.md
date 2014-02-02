@@ -3,7 +3,8 @@
  * [Code Conventions](https://github.com/it-workshop/caroline/wiki/CodeConventions) &mdash; описание стиля кодирования;
  * [Workflow](https://github.com/it-workshop/caroline/wiki/Workflow) &mdash; описание схемы работы с трекером и репозиторием;
  * [Sources](https://github.com/it-workshop/caroline/wiki/Sources) &mdash; описание содержимого репозитория;
- * [Build On Mac](https://github.com/it-workshop/caroline/wiki/BuildOnMac) &mdash; инструкция по сборке проекта на Mac OS X.
+ * [Build On Mac](https://github.com/it-workshop/caroline/wiki/BuildOnMac) &mdash; инструкция по сборке проекта на Mac OS X;
+ * [Build On Windows](https://github.com/it-workshop/caroline/wiki/BuildOnWindows) &mdash; инструкция по сборке проекта на Windows.
 
 # Текущее состояние дел
 
