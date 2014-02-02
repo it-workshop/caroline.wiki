@@ -4,7 +4,8 @@
  * [Workflow](https://github.com/it-workshop/caroline/wiki/Workflow) &mdash; описание схемы работы с трекером и репозиторием;
  * [Sources](https://github.com/it-workshop/caroline/wiki/Sources) &mdash; описание содержимого репозитория;
  * [Build On Mac](https://github.com/it-workshop/caroline/wiki/BuildOnMac) &mdash; инструкция по сборке проекта на Mac OS X;
- * [Build On Windows](https://github.com/it-workshop/caroline/wiki/BuildOnWindows) &mdash; инструкция по сборке проекта на Windows.
+ * [Build On Windows](https://github.com/it-workshop/caroline/wiki/BuildOnWindows) &mdash; инструкция по сборке проекта на Windows;
+ * [Build On Linux](https://github.com/it-workshop/caroline/wiki/BuildOnLinux) &mdash; инструкция по сборке проекта на Linux.
 
 # Текущее состояние дел
 
