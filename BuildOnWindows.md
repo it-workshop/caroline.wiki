@@ -15,7 +15,13 @@ Git также берется с официального сайта http://git-
     git clone git@github.com:martine/ninja.git && cd ninja
     ./bootstrap.py
 
-TODO(@alex-ac): Добавить инфу про OpenCV.
+OpenCV можно скачать с официального сайта http://opencv.org/. Также, можно собрать самостоятельно:
+
+    git clone git@github.com:Itseez/opencv.git && cd opencv
+    cmake -DCMAKE_INSTALL_PREFIX=/c/opencv -G Ninja
+    ninja && ninja install
+
+В случае, если не указать ```-DCMAKE_INSTALL_PREFIX```, установка будет произведена в подкаталог ```install```. ```-G Ninja``` и ```ninja && ninja install``` нужны при использовании ninja. При использовании Visual studio нужно будет открыть и собрать сгенерированный проект. В данном случае процесс описывается для msys bash, в котором /c/opencv заменится на C:\opencv.
 
 # Предварительные <s>ласки</s> пляски с бубном
 
@@ -46,11 +52,9 @@ TODO(@alex-ac): Добавить инфу про OpenCV.
 Стоит собирать проект в отдельной директории (например out), чтобы не мешать генерируемые файлы с исходными, в .gitignore они, конечно, перечисленны, но скорее всего не все. А мусор в репозитории никто не любит.
 
     mkdir out && cd out
-    cmake -DCMAKE_BUILD_TYPE=Debug -Dgtest_force_shared_crt=ON -G Ninja ..
+    cmake -DCMAKE_BUILD_TYPE=Debug -Dgtest_force_shared_crt=ON -DOpenCV_DIR=/c/opencv -G Ninja ..
 
-```-G Ninja``` нужен только при использовании ninja, как и ```-DCMAKE_BUILD_TYPE=Debug```, который нужен только если вы хотите включить дебажную сборку при сборке ниндзей. Тип сборки при использовании Visual Studio задается в самой студии. ```-Dgtest_force_shared_crt=ON``` нужен из-за бага. Можно будет убрать, когда пофиксится.
-
-TODO(@alex-ac): Добавить инфу про OpenCV.
+```-G Ninja``` нужен только при использовании ninja, как и ```-DCMAKE_BUILD_TYPE=Debug```, который нужен только если вы хотите включить дебажную сборку при сборке ниндзей. Тип сборки при использовании Visual Studio задается в самой студии. ```-Dgtest_force_shared_crt=ON``` нужен из-за бага. Можно будет убрать, когда пофиксится. Вместо ```/c/opencv``` должен быть путь, в который была установлена opencv (директория с файлом OpenCVConfig.cmake).
 
 По умолчанию cmake создает проект для установленной в системе Visual Studio.
 
