@@ -21,7 +21,7 @@ OpenCV можно скачать с официального сайта http://o
     cmake -DCMAKE_INSTALL_PREFIX=/c/opencv -G Ninja
     ninja && ninja install
 
-Если без Ninja:  cmake -DCMAKE_INSTALL_PREFIX="Путь установки" "Директория с OpenCVConfig.cmake"
+Если без Ninja: ```cmake -DCMAKE_INSTALL_PREFIX="Путь установки" "Директория с OpenCVConfig.cmake"```
 Далее в Visual studio нужно будет открыть и собрать сгенерированный проект.
 
 В случае, если не указать ```-DCMAKE_INSTALL_PREFIX```, установка будет произведена в подкаталог ```install```. 
