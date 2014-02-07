@@ -5,14 +5,16 @@
  * [Sources](https://github.com/it-workshop/caroline/wiki/Sources) &mdash; описание содержимого репозитория;
  * [Build On Mac](https://github.com/it-workshop/caroline/wiki/BuildOnMac) &mdash; инструкция по сборке проекта на Mac OS X;
  * [Build On Windows](https://github.com/it-workshop/caroline/wiki/BuildOnWindows) &mdash; инструкция по сборке проекта на Windows;
- * [Build On Linux](https://github.com/it-workshop/caroline/wiki/BuildOnLinux) &mdash; инструкция по сборке проекта на Linux.
+ * [Build On Linux](https://github.com/it-workshop/caroline/wiki/BuildOnLinux) &mdash; инструкция по сборке проекта на Linux;
+ * [GTest](https://github.com/it-workshop/caroline/wiki/GTest) &mdash; мини-гайд по юнит-тестам.
 
 # Текущее состояние дел
 
 Планы на текущую неделю:
 
  * Вова (@VladimirGl) занимается базовыми компонентами 3D геометрии.
- * Саша (@alex-ac) занимается инфраструктурными задачами и загрузкой изображений.
+ * Костя (@PilgrimViis) занимается загрузкой изображений.
+ * Саша (@alex-ac) занимается генерацией тестовых данных и инфраструктурными задачами.
 
 # Задача на первый этап
 
