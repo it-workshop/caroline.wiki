@@ -6,14 +6,15 @@
  * [Build On Mac](https://github.com/it-workshop/caroline/wiki/BuildOnMac) &mdash; инструкция по сборке проекта на Mac OS X;
  * [Build On Windows](https://github.com/it-workshop/caroline/wiki/BuildOnWindows) &mdash; инструкция по сборке проекта на Windows;
  * [Build On Linux](https://github.com/it-workshop/caroline/wiki/BuildOnLinux) &mdash; инструкция по сборке проекта на Linux;
- * [GTest](https://github.com/it-workshop/caroline/wiki/GTest) &mdash; мини-гайд по юнит-тестам.
+ * [GTest](https://github.com/it-workshop/caroline/wiki/GTest) &mdash; мини-гайд по юнит-тестам;
+ * [Blender as python module](https://github.com/it-workshop/caroline/wiki/Blender-As-Python-Module) &mdash; гайд по сборке блендера в виде питонячего модуля.
 
 # Текущее состояние дел
 
 Планы на текущую неделю:
 
- * Вова (@VladimirGl) занимается базовыми компонентами 3D геометрии.
- * Костя (@PilgrimViis) занимается загрузкой изображений.
+ * Вова (@VladimirGl) занимается базовыми компонентами 3D геометрии (ревью) а также придумывает метрику для оценки алгоритмов получения оптического потока.
+ * Костя (@PilgrimViis) занимается загрузкой изображений (ревью).
  * Саша (@alex-ac) занимается генерацией тестовых данных и инфраструктурными задачами.
 
 # Задача на первый этап
