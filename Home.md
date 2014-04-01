@@ -8,6 +8,7 @@
  * [Build On Linux](https://github.com/it-workshop/caroline/wiki/BuildOnLinux) &mdash; инструкция по сборке проекта на Linux;
  * [GTest](https://github.com/it-workshop/caroline/wiki/GTest) &mdash; мини-гайд по юнит-тестам;
  * [Blender as python module](https://github.com/it-workshop/caroline/wiki/Blender-As-Python-Module) &mdash; гайд по сборке блендера в виде питонячего модуля.
+ * [Third-party patches](https://github.com/it-workshop/caroline/wiki/ThirdPartyPatches) &mdash; Патчи в сторонние проекты, сделанные в рамках работы.
 
 # Текущее состояние дел
 
