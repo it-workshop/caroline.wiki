@@ -1,8 +1,18 @@
 Сборка на Linux будет по-проще, чем на остальных платформах, во многом благодаря тому, что все зависимости можно спокойно взять из репозиториев и не мучаться с их конфигурацией.
 
 # Устанавливаем все необходимое
-
-Итак, устанавливаем из репозиториев gcc или clang, cmake, make или ninja (имя пакета ninja-build на Debian Jessie), python, git, opencv. Половина из этого списка скорее всего уже есть в системе.
+В простейшем случае предварительно установить нужно только git и opencv. У проекта есть репозиторий depot_tools где собраны все инструменты, необходимые для работы с проектом. А именно: clang, llvm, cmake, ninja, protoc, python. Все что нужно: загрузить репозиторий и указать системе путь до бинарников в нем. 
+   
+      git clone http://stash.technoworks.ru/scm/caroline/depot_tools_linux.git  
+      PATH=$PATH:/path/to/depot_tools/bin; export PATH  
+ 
+Или же, устанавливаем все из репозиториев:  
+ gcc или clang,  
+ protoc (пакет protobuf-compiler на Debian Wheezy),     
+ cmake,  
+ make или ninja (имя пакета ninja-build на Debian Jessie),  
+ python, git, opencv.  
+ Половина из этого списка скорее всего уже есть в системе.  
 
 # Конфигурируем репозиторий
 
